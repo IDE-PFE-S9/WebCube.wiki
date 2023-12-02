@@ -5,7 +5,7 @@ This section outlines the deployment architecture of the WebCube solution, expla
 ## Environment Setup
 Detailed steps for setting up the necessary infrastructure for different environments:
 
-- **Development Environment:** Mainly did through local development for year 1, maybe can be improve through CI/CD in the future.
+- **Development Environment:** Mainly did through local development for year 1, maybe can be improve through CI/CD & real dev deployment in the future.
 - **Production Environment:** Deployed through OpsWebCube repository that stored Terraform code.
 
 ## Prerequires before uses this project
