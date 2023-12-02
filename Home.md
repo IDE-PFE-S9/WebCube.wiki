@@ -17,7 +17,8 @@ See our poster for global view of the project.
 ## Goals
 - Modern web-based IDE
 - Built on scalable infra
-- Focused on maintainably - Practical work mode
+- Focused on maintainably 
+- Practical work mode
 - Examination mode
 - Monitoring system
 - Modeling tools
