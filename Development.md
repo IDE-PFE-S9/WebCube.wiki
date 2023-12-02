@@ -1,4 +1,3 @@
-# Development 
 
 ## Code Structure Overview
 In this section, we provide an overview of the WebCube's code structure, including its main components and architecture.
