@@ -1,0 +1,36 @@
+# Welcome to the WebCube Project wiki
+
+## Project Overview
+WebCube is an innovative solution designed to build a modern Integrated Development Environment (IDE) that is tailored for industrial deployment, ensuring it is both maintainable and user-friendly.  
+
+## Goals
+- Modern web-based IDE
+- Built on scalable infra
+- Focused on maintainably - Practical work mode
+- Examination mode
+- Monitoring system
+- Modeling tools
+
+## Getting Started
+To get started with WebCube, follow these steps:
+1. **Read carefully & completely documentations** 
+2. **Follow advices** 
+3. **Improve the project**
+
+
+## Contribution Guidelines
+
+We welcome contributions to the WebCube project only for next ESEO students in PFE! 
+To contribute, please adhere to the following guidelines:
+
+     Coding Standards: Basics git & DevOps methods 
+     Branching Strategy: 1 branch = 1 functionality or adding in code
+     Pull Request Process: 1 functionality PR -into-> dev branch
+
+## License
+
+WebCube is released under the ©ESEO 2018.  
+
+## Contact
+
+For more information or inquiries about the WebCube project, feel free to contact us through eseo emails.
