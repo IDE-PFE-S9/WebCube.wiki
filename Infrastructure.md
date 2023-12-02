@@ -5,18 +5,21 @@ This section outlines the deployment architecture of the WebCube solution, expla
 ## Environment Setup
 Detailed steps for setting up the necessary infrastructure for different environments:
 
-- **Development Environment:** [Instructions for setting up the development environment]
-- **Staging Environment:** [Instructions for setting up the staging environment]
-- **Production Environment:** [Instructions for setting up the production environment]
+- **Development Environment:** Mainly did through local development for year 1, maybe can be improve through CI/CD in the future.
+- **Production Environment:** Deployed through OpsWebCube repository that stored Terraform code.
 
-## Continuous Integration and Deployment (CI/CD)
-Explaining the CI/CD processes and tools used in WebCube:
+## Prerequires before uses this project
 
-- **CI/CD Pipeline:** Overview of the pipeline stages and their purpose.
-- **Tools Used:** [List and describe CI/CD tools used, like Jenkins, GitHub Actions, etc.]
-- **Deployment Steps:** 
-  ```bash
-  [Commands or steps for deployment]
+First you will need to learn more about :  
+<br>
+ <img src="https://user-images.githubusercontent.com/31406378/108641411-f9374f00-7496-11eb-82a7-0fa2a9cc5f93.png" width="50" height="50"> 
+[What is Terraform ?](https://developer.hashicorp.com/terraform/intro)                        <img src="https://wiki.deimos.fr/images/c/ce/Openstack-logo.png" width="50" height="50"> 
+[What is OpenStack ?](https://www.openstack.org/)                           <img src="https://cdn.icon-icons.com/icons2/2407/PNG/512/docker_icon_146192.png" width="50" height="50"> 
+[What is Docker ?](https://docs.docker.com/get-started/overview/)  
+
+</br>
+
+## Tips to manipulate Infra
 
 ## Monitoring and Logging
 
