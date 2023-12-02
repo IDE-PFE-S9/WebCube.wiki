@@ -4,8 +4,15 @@
 WebCube is an innovative solution designed to build a modern Integrated Development Environment (IDE) that is tailored for industrial deployment, ensuring it is both maintainable and user-friendly.  
 
 Divided in 2 main domains :
- * **Developments** (Source code of [WebCube](https://github.com/IDE-PFE-S9/WebCube) solution)
- * **Infrastructure** (Manage deployment of WebCube solution through [OpsWebCube](https://github.com/IDE-PFE-S9/OpsWebCube) )
+ * **Developments** (Source code of [WebCube](https://github.com/IDE-PFE-S9/WebCube) solution)  
+[See wiki](https://github.com/IDE-PFE-S9/WebCube/wiki/Development)  
+
+ * **Infrastructure** (Manage deployment of WebCube solution through [OpsWebCube](https://github.com/IDE-PFE-S9/OpsWebCube) )   
+[See wiki](https://github.com/IDE-PFE-S9/WebCube/wiki/Infrastructure) 
+
+See our poster for global view of the project.  
+[Poster_PFE_2023_01.pdf](https://github.com/IDE-PFE-S9/WebCube/files/13536189/Poster_PFE_2023_01.pdf)
+
 
 ## Goals
 - Modern web-based IDE
