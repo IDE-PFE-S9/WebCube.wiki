@@ -1,4 +1,3 @@
-# Infrastructure
 
 ## Deployment Overview
 This section outlines the deployment architecture of the WebCube solution, explaining how various components are deployed and interact in the production environment.
