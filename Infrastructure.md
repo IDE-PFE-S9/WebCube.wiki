@@ -19,6 +19,23 @@ First you will need to learn more about :
 
 </br>
 
+## Understanding the code & infra architecture
+
+You should read attentively the OpsWebCube README.md file : 
+https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md  
+
+First of all, the infra conception was done through several ideas the first year of this project according to needs. 
+You will see of course a **DNS** that will be used for the communication facilities between instances.  
+The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend).  
+There was an LSP server that wasn't deployed on this project but maybe can be used in the future (see source code of container [here](https://github.com/theolurat/eclipse.jdt.ls-docker)).  
+We choose **MariaDB** database, so there is a server in the backend for that (which store data for application used purpose)
+Then we choose to implement a **RabbitMQ** server that will manage compilation/test jobs and communicate with both **compiler** that will create .jar files by compiling java code.  
+Finally, we choose to use **NFS** server for the synchronisation of users code (/code) between web-app & compiler, so it will centralize and allow them to share files between each others.
+
+## Understanding networking of the project
+
+# TABLEAU R2SEAU
+
 ## Tips to manipulate Infra
 
 ## Monitoring and Logging
