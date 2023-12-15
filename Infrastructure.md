@@ -29,8 +29,10 @@ You will see of course a **DNS** that will be used for the communication facilit
 The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend).  
 There was an LSP server that wasn't deployed on this project but maybe can be used in the future (see source code of container [here](https://github.com/theolurat/eclipse.jdt.ls-docker)).  
 We choose **MariaDB** database, so there is a server in the backend for that (which store data for application used purpose)
-Then we choose to implement a **RabbitMQ** server that will manage compilation/test jobs and communicate with both **compiler** that will create .jar files by compiling java code.  
-Finally, we choose to use **NFS** server for the synchronisation of users code (/code) between web-app & compiler, so it will centralize and allow them to share files between each others.
+Then we choose to implement a **RabbitMQ** server that will manage compilation/test jobs and communicate with both **Compiler** that will create .jar files by compiling java code.  
+Finally, we choose to use **NFS** server for the synchronisation of users code (/code) between web-app & compiler, so it will centralize and allow them to share files between each others.  
+
+Actually, **7 instances were deployed**, but of course it's **scalable** so you can expend infra if needed.
 
 ## Understanding networking of the project
 
