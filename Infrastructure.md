@@ -8,7 +8,7 @@ Detailed steps for setting up the necessary infrastructure for different environ
 - **Development Environment:** Mainly did through local development for year 1, maybe can be improve through CI/CD & real dev deployment in the future.
 - **Production Environment:** Deployed through OpsWebCube repository that stored Terraform code.
 
-## Prerequires before uses this project
+## Prerequires before using this project
 
 First you will need to learn more about :  
 <br>
