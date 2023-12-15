@@ -21,9 +21,6 @@ First you will need to learn more about :
 
 ## Understanding the code & infra architecture
 
-You should read attentively the OpsWebCube README.md file : 
-https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md  
-
 First of all, the infra conception was done through several ideas the first year of this project according to needs. 
 You will see of course a **DNS** that will be used for the communication facilities between instances.  
 The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend).  
@@ -33,6 +30,10 @@ Then we choose to implement a **RabbitMQ** server that will manage compilation/t
 Finally, we choose to use **NFS** server for the synchronisation of users code (/code) between web-app & compiler, so it will centralize and allow them to share files between each others.  
 
 Actually, **7 instances were deployed**, but of course it's **scalable** so you can expend infra if needed.
+
+
+You should read attentively the OpsWebCube README.md file in order to understand the Terraform code :   
+https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md  
 
 ## Understanding networking of the project
 
