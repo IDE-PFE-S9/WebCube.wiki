@@ -1,5 +1,10 @@
 # Welcome to the WebCube Project wiki
 
+<div align="center">
+  <img src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/d0aac57d-3d4a-4c49-a011-65d34eb17a1e" alt="WebCube Logo" width="300"/>
+</div>
+
+
 ## Project Overview
 WebCube is an innovative solution designed to build a modern Integrated Development Environment (IDE) that is tailored for industrial deployment, ensuring it is both maintainable and user-friendly.  
 
