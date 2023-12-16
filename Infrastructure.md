@@ -40,6 +40,10 @@ https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md
 
 ## Tips to manipulate Infra
 
+In order to deploy infra follow Readme.md of OpsWebCube repository :  
+
+**https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md#usage-with-gitlab-cicd-pipelines**
+
 ## Monitoring and Logging
 
 Describing the monitoring and logging strategies implemented in WebCube:
