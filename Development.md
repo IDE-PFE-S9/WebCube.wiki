@@ -2,6 +2,31 @@
 
 Welcome to the dev part of the project, here you will find all the informations that will help you understand how the code works and how to develop new features. 
 
+## How it works?
+
+WebCube is a web-based IDE focused on Java development. It aims to allow ESEO students to learn Java without having to install it.
+The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch the jobs to dedicated workers. The jar files are then sent to the web application, where there are run using CheerpJ, a JVM developed in WASM. 
+
+// ADD SCHEMA FOR THE COMPILATION PROCESS
+
+The TPs are handled with the ESEO GitLab. In the database, for each TP there is a git url, allowing the server to clone the repository of the TP. 
+
+Once the TP is opened on the client, the user can modify it. When saving, a new branch is created on the git, with the uuid of the student as name. 
+
+A TP must have a specific structure to be well handled by the client
+```
+<TP-name>
+├── <notice-name>.md
+├── descriptor.xml
+├── lib
+└── src
+    ├── main
+    └── test
+```
+Inside the `lib` folder, just put the `.jar` files needed.
+Multiple notices can be in the structure, they will be opened inside a markdown viewer inside WebCube.
+
+// ADD SCHEMA FOR THE TP OPENING PROCESS
 
 ## Code Structure Overview
 There are two main folders in the project :
@@ -43,32 +68,6 @@ The project uses the base port for rabbitMQ, which is `15672`
 2. **Dependencies:** 
    ```bash
    [Commands to install necessary dependencies]
-
-## How it works ?
-
-WebCube is a web-based IDE focused on Java development. It aims to allow ESEO students to learn Java without having to install it.
-The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch the jobs to dedicated workers. The jar files are then sent to the web application, where there are run using CheerpJ, a JVM developed in WASM. 
-
-// ADD SCHEMA FOR THE COMPILATION PROCESS
-
-The TPs are handled with the ESEO GitLab. In the database, for each TP there is a git url, allowing the server to clone the repository of the TP. 
-
-Once the TP is opened on the client, the user can modify it. When saving, a new branch is created on the git, with the uuid of the student as name. 
-
-A TP must have a specific structure to be well handled by the client
-```
-<TP-name>
-├── <notice-name>.md
-├── descriptor.xml
-├── lib
-└── src
-    ├── main
-    └── test
-```
-Inside the `lib` folder, just put the `.jar` files needed.
-Multiple notices can be in the structure, they will be opened inside a markdown viewer inside WebCube.
-
-// ADD SCHEMA FOR THE TP OPENING PROCESS
 
 ## Coding Standards
 
