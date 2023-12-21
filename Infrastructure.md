@@ -68,18 +68,30 @@ See network tabs below:
 
 **https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md#usage-with-gitlab-cicd-pipelines**  
 
-Now you need to check which are IPs of your instances on OpenStack Dashboard :  
+_Now you need to check which are IPs of your instances on OpenStack Dashboard :_  
  
 <img width="750" alt="Capture d’écran 2023-12-21 à 09 32 24" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/6d384bfc-c243-466d-9e31-88fed58748f0">  
 
-**Thirdly**, you can ssh to all instances and check containers status : 
+**Thirdly**, you can ssh to all instances and check containers status :  
 
-SSH commands will be the same for you to ssh to web-app instance :  
+_SSH command will be the same for you to ssh to web-app instance :_  
 `ssh -i <your-ssh-private-key> debian@172.24.6.X`
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 09 43 59" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/c9f4c919-1073-4f63-ab9b-d1de5df98734">
 
+**Finally**, in order to ssh to all over instances (that are in private network), you will need to copy your private ssh key to web-app instance :  
 
+_SCP command will be the same for you to copy private-key to web-app instance :_   
+`scp -i <your-ssh-private-key> <your-ssh-private-key> debian@172.24.6.43:/home/debian/.`
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 09 56 11" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/3e492568-3a88-48ac-89d7-a94f1b2951d2">
+
+_Now you can use the ssh key to connect to all over instances (located in public & private network) using DNS resolved names :_  
+`ssh -i <your-ssh-private-key> debian@pfewc-<service-name>-<back-or-front>`
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 10 01 52" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/2ad5d283-1f9c-438c-b7ef-a0a5e4f6fdf4">
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 10 02 52" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/6c01dc40-4f4f-4580-bffd-bc681ec8e89f">
 
 
 ## Monitoring and Logging (manually)
