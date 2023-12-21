@@ -40,7 +40,7 @@ See network tabs below:
 
 | Instance    | Public Network | Private Network |
 | ----------- | -------------- | --------------- |
-| dns         | True           | True            |
+| dns         | True           | False           |
 | web-app     | True           | True            |
 | mariadb     | False          | True            |
 | rabbitmq    | False          | True            |
@@ -57,31 +57,15 @@ In order to deploy infra follow Readme.md of OpsWebCube repository :
 
 **https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md#usage-with-gitlab-cicd-pipelines**
 
-## Monitoring and Logging
-
-Describing the monitoring and logging strategies implemented in WebCube:
-
-    Monitoring Tools: [List of tools and their purpose in monitoring the infrastructure]
-    Logging Practices: [Description of logging practices and tools used]
+## Monitoring and Logging (manually)
 
 ## Security Practices
 
-Security is paramount. This section covers the security measures implemented:
-
-    Security Measures: [Description of security measures in place]
-    Best Security Practices: [List of best practices followed]
-
 ## Scaling and Performance Optimization
-
-Guidelines and strategies for scaling the WebCube solution and optimizing its performance:
-
-    Scaling Strategies: [Details on how WebCube can be scaled]
-    Performance Optimization: [Tips and techniques for optimizing performance]
 
 ## Troubleshooting
 
 Providing solutions to common deployment and infrastructure-related issues:
 
-    Common Issue 1: Networks issues behind OpenStack solutions so instances are not launching as expected.
+    Common Issue 1: Networks issues behind OpenStack solutions so instances are not launching as expected --> Restart deployment
     Common Issue 2: [Description and resolution]
-    [Additional issues and resolutions]
