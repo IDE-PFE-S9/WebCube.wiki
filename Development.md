@@ -28,6 +28,12 @@ Multiple notices can be in the structure, they will be opened inside a markdown 
 
 // ADD SCHEMA FOR THE TP OPENING PROCESS
 
+### .WC archives
+To prevent any bug related to server crashes that could appear during the use of the application, we have added an archive functionality. It allows the user to directly download all of the sources files currently opened in it's browser, under a .WC format. This archive is cyphered using AES-128, the key is specific to the user. This prevents students from sharing code. 
+
+### Testing 
+The tests inside a TP are executed using JUnit5. The process is very close to the compilation one, but the tests are ran directly inside the compilers units. The string result is parsed, and sent back via the API to the client. 
+
 ## Code Structure Overview
 There are two main folders in the project :
 - api
