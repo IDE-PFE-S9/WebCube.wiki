@@ -61,7 +61,7 @@ See network tabs below:
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 09 34 42" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/12f91bac-67af-45cf-b3cc-1a23aca38bd6">
 
-2. _Copy public-key to `OpsWebCube/data/scripts/user_data.sh`_ : 
+2. _Copy public-key to `OpsWebCube/data/scripts/user_data.sh`_ AND save pivate-key in your laptop : 
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 09 37 56" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/1cbc6be5-df6d-4913-bcf0-ac9d6ac910b7">  
   
