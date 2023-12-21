@@ -55,7 +55,7 @@ See network tabs below:
 
 ## Tips to manipulate Infra
 
-**First of all**, before deployment you will have to use an ssh key in order to ssh to all instances, follow next steps to correctly set up that :  
+**First of all**, before deployment you will have to use an ssh key in order to ssh into all instances, follow next steps to correctly set up that :  
 
 1. _Create an ssh key_ : 
 
