@@ -36,7 +36,20 @@ https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md
 
 ## Understanding networking of the project
 
-# TABLEAU R2SEAU
+See network tabs below:
+
+| Instance    | Public Network | Private Network |
+| ----------- | -------------- | --------------- |
+| dns         | True           | True            |
+| web-app     | True           | True            |
+| mariadb     | False          | True            |
+| rabbitmq    | False          | True            |
+| nfs         | False          | True            |
+| compiler1   | False          | True            |
+| compiler2   | False          | True            |
+
+**Public Network  = 192.168.1.0/24**  
+**Private Network = 172.24.0.0/24**
 
 ## Tips to manipulate Infra
 
