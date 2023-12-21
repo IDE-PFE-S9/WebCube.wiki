@@ -89,7 +89,7 @@ _SCP command will be the same for you to copy private-key to web-app instance :_
 <img width="750" alt="Capture d’écran 2023-12-21 à 09 56 11" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/3e492568-3a88-48ac-89d7-a94f1b2951d2">
 
 _Now you can use the ssh key to connect to all over instances (located in public & private network) using DNS resolved names :_  
-`ssh -i <your-ssh-private-key> debian@pfewc-<service-name>-<back-or-front>`
+`ssh -i <your-ssh-private-key> debian@pfewc-<service-name>-<back-or-front>.webcube.pfe.dns`
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 10 01 52" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/2ad5d283-1f9c-438c-b7ef-a0a5e4f6fdf4">
 
