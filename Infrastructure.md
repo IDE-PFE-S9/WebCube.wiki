@@ -38,18 +38,20 @@ https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md
 
 See network tabs below:
 
-| Instance    | Public Network | Private Network |
-| ----------- | -------------- | --------------- |
-| dns         | True           | False           |
-| web-app     | True           | True            |
-| mariadb     | False          | True            |
-| rabbitmq    | False          | True            |
-| nfs         | False          | True            |
-| compiler1   | False          | True            |
-| compiler2   | False          | True            |
+| Instance    | Public Network | Private Network | DNS front name                           | DNS back name                        |
+| ----------- | -------------- | --------------- | ---------------------------------------- | ------------------------------------ |
+| dns         | True           | False           | pfewc-dns.webcube.pfe.dns                | X                                    |
+| web-app     | True           | True            | pfewc-web-app-front.webcube.pfe.dns      | pfewc-web-app-back.webcube.pfe.dns   |
+| mariadb     | False          | True            | pfewc-mariadb-front.webcube.pfe.dns   (X)| pfewc-mariadb-back.webcube.pfe.dns   |
+| rabbitmq    | False          | True            | pfewc-rabbitmq-front.webcube.pfe.dns  (X)| pfewc-web-app-back.webcube.pfe.dns   |
+| nfs         | False          | True            | pfewc-nfs-front.webcube.pfe.dns       (X)| pfewc-nfs-back.webcube.pfe.dns       |
+| compiler    | False          | True            | pfewc-compiler-front.webcube.pfe.dns  (X)| pfewc-compiler-back.webcube.pfe.dns  |
+| compiler2   | False          | True            | pfewc-compiler2-front.webcube.pfe.dns (X)| pfewc-compiler2-back.webcube.pfe.dns |
 
 **Public (Front) Network  = 192.168.1.0/24**  
 **Private (Back) Network = 172.24.0.0/24**
+
+> **_NOTE:_**  All public network with False boolean are by default **UNACTIVATED** .
 
 ## Tips to manipulate Infra
 
@@ -93,6 +95,7 @@ _Now you can use the ssh key to connect to all over instances (located in public
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 10 02 52" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/6c01dc40-4f4f-4580-bffd-bc681ec8e89f">
 
+<img width="750" alt="Capture d’écran 2023-12-21 à 10 05 16" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/a19b8848-0253-4cf2-89db-228b43f72093">
 
 ## Monitoring and Logging (manually)
 
