@@ -28,7 +28,7 @@ Multiple notices can be in the structure, they will be opened inside a markdown 
 
 // ADD SCHEMA FOR THE TP OPENING PROCESS
 
-### .WC archives
+### WebCube archives
 To prevent any bug related to server crashes that could appear during the use of the application, we have added an archive functionality. It allows the user to directly download all of the sources files currently opened in it's browser, under a .WC format. This archive is cyphered using AES-128, the key is specific to the user. This prevents students from sharing code. 
 
 ### Testing 
@@ -46,6 +46,8 @@ It's the RESTful API
 You will also need to have a MySQL/MariaDB server running. 
 You can change the url/username/password for development inside 
 `api/src/main/resources/application-dev.properties`
+
+// ADD DATABASE SCHEME
 
 To run it for development purposes:
 ```bash
@@ -84,16 +86,8 @@ We adhere to specific coding standards to maintain code quality and readability:
     Code Review Process: [Description of the code review process]
 
 ## Testing
-
-A robust testing strategy ensures the reliability of our code:
-
-    Unit Testing: [Details about unit testing approach and tools]
-    Integration Testing: [Details about integration testing approach and tools]
-    How to Run Tests:
-
-    bash
-
-    [Commands to run the tests]
+This project is tested using playwright. You can run the tests by calling `npm run test`. There are no unit tests, because the functionalities are too complex (involving multiple containers and file compression processes). So we choose to focus on end-to-end tests. 
+All the tests are located insinde the `web-app/tests` folder.  
 
 ## Troubleshooting Common Issues
 
