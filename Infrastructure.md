@@ -51,7 +51,7 @@ See network tabs below:
 **Public (Front) Network  = 192.168.1.0/24**  
 **Private (Back) Network = 172.24.0.0/24**
 
-> **_NOTE:_**  All public network with False boolean are by default **UNACTIVATED** .
+> **_NOTE:_**  All public network with False boolean are by default **UNACTIVATED (X)** .
 
 ## Tips to manipulate Infra
 
