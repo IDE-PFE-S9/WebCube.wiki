@@ -97,12 +97,6 @@ _Now you can use the ssh key to connect to all over instances (located in public
 
 <img width="750" alt="Capture d’écran 2023-12-21 à 10 05 16" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/a19b8848-0253-4cf2-89db-228b43f72093">
 
-## Monitoring and Logging (manually)
-
-## Security Practices
-
-## Scaling and Performance Optimization
-
 ## Troubleshooting
 
 Providing solutions to common deployment and infrastructure-related issues:
