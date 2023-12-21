@@ -48,14 +48,39 @@ See network tabs below:
 | compiler1   | False          | True            |
 | compiler2   | False          | True            |
 
-**Public Network  = 192.168.1.0/24**  
-**Private Network = 172.24.0.0/24**
+**Public (Front) Network  = 192.168.1.0/24**  
+**Private (Back) Network = 172.24.0.0/24**
 
 ## Tips to manipulate Infra
 
-In order to deploy infra follow Readme.md of OpsWebCube repository :  
+**First of all**, before deployment you will have to use an ssh key in order to ssh to all instances, follow next steps to correctly set up that :  
 
-**https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md#usage-with-gitlab-cicd-pipelines**
+1. _Create an ssh key_ : 
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 09 34 42" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/12f91bac-67af-45cf-b3cc-1a23aca38bd6">
+
+2. _Copy public-key to `OpsWebCube/data/scripts/user_data.sh`_ : 
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 09 37 56" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/1cbc6be5-df6d-4913-bcf0-ac9d6ac910b7">  
+  
+
+**Secondly**, in order to deploy infra follow README.md of OpsWebCube repository :  
+
+**https://github.com/IDE-PFE-S9/OpsWebCube/blob/main/README.md#usage-with-gitlab-cicd-pipelines**  
+
+Now you need to check which are IPs of your instances on OpenStack Dashboard :  
+ 
+<img width="750" alt="Capture d’écran 2023-12-21 à 09 32 24" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/6d384bfc-c243-466d-9e31-88fed58748f0">  
+
+**Thirdly**, you can ssh to all instances and check containers status : 
+
+SSH commands will be the same for you to ssh to web-app instance :  
+`ssh -i <your-ssh-private-key> debian@172.24.6.X`
+
+<img width="750" alt="Capture d’écran 2023-12-21 à 09 43 59" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/c9f4c919-1073-4f63-ab9b-d1de5df98734">
+
+
+
 
 ## Monitoring and Logging (manually)
 
