@@ -12,7 +12,7 @@ Welcome to the dev part of the project, here you will find all the informations 
 
 ### Installation
 To be able to develop WebCube, you will need to: 
-1. Clone the repository : `git clone `
+1. Clone the repository : `git clone https://github.com/IDE-PFE-S9/WebCube.git`
 2. go inside the web-app directory and install the librairies: `cd web-app & npm install`
 3. Start the front-end application: `npm run dev` (runs on localhost:5173)
 4. Go to the api directory: `cd ../api`
