@@ -27,6 +27,7 @@ The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch th
 
 // ADD SCHEMA FOR THE COMPILATION PROCESS
 
+## TP structure
 The TPs are handled with the ESEO GitLab. In the database, for each TP there is a git url, allowing the server to clone the repository of the TP. 
 
 Once the TP is opened on the client, the user can modify it. When saving, a new branch is created on the git, with the uuid of the student as name. 
@@ -47,10 +48,10 @@ Multiple notices can be in the structure, they will be opened inside a markdown 
 // ADD SCHEMA FOR THE TP OPENING PROCESS
 
 ### WebCube archives
-To prevent any bug related to server crashes that could appear during the use of the application, we have added an archive functionality. It allows the user to directly download all of the sources files currently opened in it's browser, under a .WC format. This archive is cyphered using AES-128, the key is specific to the user. This prevents students from sharing code. 
+To prevent any bug related to server crashes that could appear during the use of the application, we have added an archive functionality. It allows the user to directly download all of the sources files currently opened in it's browser, under a .WC format. This archive is cyphered using AES-128 with akey specific to the user. This prevents students from sharing code. 
 
 ### Testing 
-The tests inside a TP are executed using JUnit5. The process is very close to the compilation one, but the tests are ran directly inside the compilers units. The string result is parsed, and sent back via the API to the client. 
+The tests are handled in the same way as the executable code. The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch the jobs to dedicated workers. The jar files are then sent to the web application, where there are run using CheerpJ, a JVM developed in WASM. The only twist is that the manifest of the jar file is specifying another main class, which discovers and runs the tests. 
 
 ## Code Structure Overview
 There are two main folders in the project :
