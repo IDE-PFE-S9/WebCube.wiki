@@ -2,6 +2,24 @@
 
 Welcome to the dev part of the project, here you will find all the informations that will help you understand how the code works and how to develop new features. 
 
+## Getting started
+### Requirements
+- Node.js 
+- Java 11
+- Maven 2.7
+- MySQL or MariaDB
+- RabbitMQ
+
+### Installation
+To be able to develop WebCube, you will need to: 
+1. Clone the repository : `git clone `
+2. go inside the web-app directory and install the librairies: `cd web-app & npm install`
+3. Start the front-end application: `npm run dev` (runs on localhost:5173)
+4. Go to the api directory: `cd ../api`
+5. Start a MySQL/MariaDB database and set the url and credentials of it inside the `api/src/main/resources/application-dev.properties` file
+6. Start the back-end application: `mvn spring-boot:run`
+7. Go to the 
+
 ## How it works?
 
 WebCube is a web-based IDE focused on Java development. It aims to allow ESEO students to learn Java without having to install it.
