@@ -28,6 +28,10 @@ The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch th
 
 // ADD SCHEMA FOR THE COMPILATION PROCESS
 
+### UML generation
+To generate UML from the Java code, we use ANTLR4, a powerful parsing tool which comes out of the box with a Javascript lexer and a parser for Java. This allow us to handle the whole process on the client side, thus avoiding API calls. The diagrams are made with Mermaid.js, which is a library that provides a descriptive language to create multiple sorts of diagrams. 
+The passage from ANTLR4 to Mermaid is handled directly by us inside the svelte files, retriving for each Java file the classes, methods, fields, interfaces and modificators. 
+
 ## TP structure
 The TPs are handled with the ESEO GitLab. In the database, for each TP there is a git url, allowing the server to clone the repository of the TP. 
 
