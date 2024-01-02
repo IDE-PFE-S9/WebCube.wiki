@@ -30,7 +30,7 @@ The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch th
 
 
 ### Security
-The application accesses are restrained using Spring Security. To authentifiate, the user is redirected on an Azure connection page, linked to the ESEO Azure Active Directory. Once the user is authentified using Azure, it's token is used by the API to create a proprietary Json Web Token, that contains more informations than the Azure Token. This JWT has a life-span of exactly one day and will be used to authentifiate the user at each API call. 
+The application accesses are restrained using Spring Security. To authentifiate, the user is redirected on an Azure connection page, linked to the ESEO Azure Active Directory. Once the user is authentified using Azure, this token is used by the API to create a proprietary Json Web Token, that contains more informations than the Azure Token. This JWT has a life-span of exactly one day and will be used to authentifiate the user at each API call. 
 
 ### UML generation
 To generate UML from the Java code, we use ANTLR4, a powerful parsing tool which comes out of the box with a Javascript lexer and a parser for Java. This allow us to handle the whole process on the client side, thus avoiding API calls. The diagrams are made with Mermaid.js, which is a library that provides a descriptive language to create multiple sorts of diagrams. 
@@ -102,6 +102,9 @@ npm install
 npm run dev
 ```
 --> Runs at http://localhost:5173
+
+Since this is a single page web application, there is no routing. Everything is directly inside the `layout.svelte` file. 
+The layout contains all the components calls to display the full application. The components are located inside the `lib` folder. The application heavily relies on Svelte stores, which are declared inside the `stores.js` file
 
 ### Server-side code compilation 
 
