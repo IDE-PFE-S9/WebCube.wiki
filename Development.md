@@ -17,8 +17,9 @@ To be able to develop WebCube, you will need to:
 3. Start the front-end application: `npm run dev` (runs on localhost:5173)
 4. Go to the api directory: `cd ../api`
 5. Start a MySQL/MariaDB database and set the url and credentials of it inside the `api/src/main/resources/application-dev.properties` file
-6. Start the back-end application: `mvn spring-boot:run`
-7. Go to the 
+6. Start the back-end application: `mvn spring-boot:run` (runs on localhost:4444)
+7. Start your RabbitMQ server (see RabbitMQ documentation https://www.rabbitmq.com/#getstarted)
+8. Run a Java Worker from here: https://github.com/theolurat/java-workers-docker
 
 ## How it works?
 
