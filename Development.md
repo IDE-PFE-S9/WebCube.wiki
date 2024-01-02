@@ -28,6 +28,10 @@ The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch th
 
 // ADD SCHEMA FOR THE COMPILATION PROCESS
 
+
+### Security
+The application accesses are restrained using Spring Security. To authentifiate, the user is redirected on an Azure connection page, linked to the ESEO Azure Active Directory. Once the user is authentified using Azure, it's token is used by the API to create a proprietary Json Web Token, that contains more informations than the Azure Token. This JWT has a life-span of exactly one day and will be used to authentifiate the user at each API call. 
+
 ### UML generation
 To generate UML from the Java code, we use ANTLR4, a powerful parsing tool which comes out of the box with a Javascript lexer and a parser for Java. This allow us to handle the whole process on the client side, thus avoiding API calls. The diagrams are made with Mermaid.js, which is a library that provides a descriptive language to create multiple sorts of diagrams. 
 The passage from ANTLR4 to Mermaid is handled directly by us inside the svelte files, retriving for each Java file the classes, methods, fields, interfaces and modificators. 
@@ -79,6 +83,15 @@ cd api
 mvn spring-boot:run
 ```
 
+It is developed using a layered architecture, including 5 layers of abstraction:
+- controller
+- services
+- dao
+- model
+- repository
+
+this allows a clear division of the tasks, leading to better maintability.
+
 ### Web-app
 Mainly written using the Svelte framework, this represents the client-side application.
 
@@ -92,15 +105,7 @@ npm run dev
 
 ### Server-side code compilation 
 
-This project allows to compile code on server, using a workers system based on rabbitMQ.
-So, to use compilations features, you need to have a rabbitMQ server running locally. 
-The project uses the base port for rabbitMQ, which is `15672`
-
-1. **Tools and IDEs:** VsCode
-2. **Dependencies:** 
-   ```bash
-   [Commands to install necessary dependencies]
-
+This part is fully handled inside another git repository here: https://github.com/theolurat/java-workers-docker
 
 ## Testing
 This project is tested using playwright. You can run the tests by calling `npm run test`. There are no unit tests, because the functionalities are too complex (involving multiple containers and file compression processes). So we choose to focus on end-to-end tests. 
