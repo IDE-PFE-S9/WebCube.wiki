@@ -101,22 +101,7 @@ The project uses the base port for rabbitMQ, which is `15672`
    ```bash
    [Commands to install necessary dependencies]
 
-## Coding Standards
-
-We adhere to specific coding standards to maintain code quality and readability:
-
-    Style Guide: [Link to or description of your style guide]
-    Best Practices: [List of best coding practices]
-    Code Review Process: [Description of the code review process]
 
 ## Testing
 This project is tested using playwright. You can run the tests by calling `npm run test`. There are no unit tests, because the functionalities are too complex (involving multiple containers and file compression processes). So we choose to focus on end-to-end tests. 
 All the tests are located insinde the `web-app/tests` folder.  
-
-## Troubleshooting Common Issues
-
-To assist in resolving common issues, we provide a troubleshooting guide:
-
-    Issue 1: [Description and solution]
-    Issue 2: [Description and solution]
-    [Additional common issues and solutions]
