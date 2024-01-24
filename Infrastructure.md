@@ -108,7 +108,7 @@ Providing solutions to common deployment and infrastructure-related issues:
 ## Relaunch docker containers through SSH
 
 1. SSH to according instance 
-2. As sudo, go to correct directory where docker-compose.yml is located
+2. As sudo, go to correct directory where **docker-compose.yml** is located
 3. Check existing containers with `docker ps -a`
 4. Identify the reason why stop containers didn't launched as expected with `docker logs <container-name>`
 5. Stop existing containers with `docker-compose stop`
