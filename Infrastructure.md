@@ -23,7 +23,10 @@ First you will need to learn more about :
 
 First of all, the infra conception was done through several ideas the first year of this project according to needs. 
 You will see of course a **DNS** that will be used for the communication facilities between instances.  
-The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend).  
+The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend). 
+
+> **_NOTE:_**  nginx folder contains an SSL auto-signed certificate with its keys.
+ 
 There was an LSP server that wasn't deployed on this project but maybe can be used in the future (see source code of container [here](https://github.com/theolurat/eclipse.jdt.ls-docker)).  
 We choose **MariaDB** database, so there is a server in the backend for that (which store data for application used purpose)
 Then we choose to implement a **RabbitMQ** server that will manage compilation/test jobs and communicate with both **Compiler** that will create .jar files by compiling java code.  
