@@ -103,10 +103,10 @@ Providing solutions to common deployment and infrastructure-related issues:
 
     Common Issue 1: Networks issues behind OpenStack solutions so instances are not launching as expected --> Restart deployment
     Common Issue 2: Sometimes containers are not launched as expected so you can follow theses steps to relaunch them :
-                    --> SSH to according instance / Go to correct directory where docker-compose.yml is located
+                    --> SSH to according instance / As sudo, go to correct directory where docker-compose.yml is located
                     Run theses commands : 
-                    `docker-compose stop`
-                    `docker-compose rm`
-                    `docker-compose up --build -d`
-                    Verify that containers are launched correctly with `docker ps -a`
+                    _docker-compose stop_
+                    _docker-compose rm_
+                    _docker-compose up --build -d_
+                    Verify that containers are launched correctly with _docker ps -a_
 
