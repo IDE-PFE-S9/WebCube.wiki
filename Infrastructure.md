@@ -102,11 +102,17 @@ _Now you can use the ssh key to connect to all over instances (located in public
 Providing solutions to common deployment and infrastructure-related issues:
 
     Common Issue 1: Networks issues behind OpenStack solutions so instances are not launching as expected --> Restart deployment
-    Common Issue 2: Sometimes containers are not launched as expected so you can follow theses steps to relaunch them :
-                    --> SSH to according instance / As sudo, go to correct directory where docker-compose.yml is located
-                    Run theses commands : 
-                    _docker-compose stop_
-                    _docker-compose rm_
-                    _docker-compose up --build -d_
-                    Verify that containers are launched correctly with _docker ps -a_
+    Common Issue 2: Sometimes containers are not launched as expected --> you can follow next part to relaunch them
+                    
 
+## Relaunch docker containers through SSH
+
+1. SSH to according instance 
+2. As sudo, go to correct directory where docker-compose.yml is located
+3. Check existing containers with `docker ps -a`
+4. Identify the reason why stop containers didn't launched as expected with `docker logs <container-name>`
+5. Stop existing containers with `docker-compose stop`
+6. Delete passed build cache and containers `docker-compose rm``
+7. Fix the issue for stopped containers
+8. Rerun all containers `docker-compose up --build -d`
+9. Verify that containers are launched correctly with `docker ps -a`
