@@ -112,7 +112,7 @@ Providing solutions to common deployment and infrastructure-related issues:
 3. Check existing containers with `docker ps -a`
 4. Identify the reason why stop containers didn't launched as expected with `docker logs <container-name>`
 5. Stop existing containers with `docker-compose stop`
-6. Delete passed build cache and containers `docker-compose rm``
+6. Delete passed build cache and containers `docker-compose rm`
 7. Fix the issue for stopped containers
 8. Rerun all containers `docker-compose up --build -d`
 9. Verify that containers are launched correctly with `docker ps -a`
