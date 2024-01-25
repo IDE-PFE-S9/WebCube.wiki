@@ -21,7 +21,7 @@ First you will need to learn more about :
 
 ## Understanding the code & infra architecture
 
-**WebCube Architecture **: 
+**WebCube Architecture** 
  
 <img width="750" alt="Capture d’écran 2024-01-25 à 15 21 36" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/a1208682-d365-49f7-959d-edd867b710f8">
 
