@@ -123,3 +123,13 @@ Providing solutions to common deployment and infrastructure-related issues:
 7. Fix the issue for stopped containers
 8. Rerun all containers `docker-compose up --build -d`
 9. Verify that containers are launched correctly with `docker ps -a`
+
+
+---
+
+<footer>
+  <p align="center">
+    <strong>ESEO WebCube</strong><br>
+    Copyright © 2018 | Written by Théo Lurat
+  </p>
+</footer>
