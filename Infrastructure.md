@@ -21,6 +21,11 @@ First you will need to learn more about :
 
 ## Understanding the code & infra architecture
 
+WebCube Architecture : 
+ 
+<img width="750" alt="Capture d’écran 2024-01-25 à 15 21 36" src="https://github.com/IDE-PFE-S9/WebCube/assets/120210590/a1208682-d365-49f7-959d-edd867b710f8">
+
+
 First of all, the infra conception was done through several ideas the first year of this project according to needs. 
 You will see of course a **DNS** that will be used for the communication facilities between instances.  
 The main part will be the **Web-App** instance that store a docker-compose which deploy 3 containers (nginx proxy, frontend, backend). 
