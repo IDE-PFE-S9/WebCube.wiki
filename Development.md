@@ -60,16 +60,15 @@ A TP must have a specific structure to be well handled by the client
 ├── lib
 └── src
     ├── main
+        └── packages
+             ├── Main.java
+             └── MainTest.java
     └── test
 ```
 Inside the `lib` folder, just put the `.jar` files needed.
 Multiple notices can be in the structure, they will be opened inside a markdown viewer inside WebCube.
 
 ![Untitled-2023-12-02-2300](https://github.com/IDE-PFE-S9/WebCube/assets/61516506/3ce2c277-3de6-4526-9c0e-a1a95aede86d)
-
-
-### WebCube archives
-To prevent any bug related to server crashes that could appear during the use of the application, we have added an archive functionality. It allows the user to directly download all of the sources files currently opened in it's browser, under a .WC format. This archive is cyphered using AES-128 with akey specific to the user. This prevents students from sharing code. 
 
 ### Testing 
 The tests are handled in the same way as the executable code. The Java code is compiled and jar-ified on server, using RabbitMQ to dispatch the jobs to dedicated workers. The jar files are then sent to the web application, where there are run using CheerpJ, a JVM developed in WASM. The only twist is that the manifest of the jar file is specifying another main class, which discovers and runs the tests. 
