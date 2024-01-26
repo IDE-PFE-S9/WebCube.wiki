@@ -18,10 +18,10 @@ To be able to develop WebCube, you will need to:
 4. Go to the api directory: `cd ../api`
 5. Start a MySQL/MariaDB database and set the url and credentials of it inside the `api/src/main/resources/application-dev.properties` file
 6. Remove the Proxy setting in the UserController.java 
-```java
+`java
 // Set the proxy
-Proxy proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress("192.168.4.8", 3128))
-clientHttpReq.setProxy(proxy); ```
+Proxy proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress("192.168.4.8", 3128));
+clientHttpReq.setProxy(proxy);`
 6. Start the back-end application: `mvn spring-boot:run` (runs on localhost:4444)
 7. Start your RabbitMQ server (see RabbitMQ documentation https://www.rabbitmq.com/#getstarted)
 8. Run a Java Worker from here: https://github.com/theolurat/java-workers-docker
