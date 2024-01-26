@@ -113,3 +113,10 @@ This part is fully handled inside another git repository here: https://github.co
 ## Testing
 This project is tested using playwright. You can run the tests by calling `npm run test`. There are no unit tests, because the functionalities are too complex (involving multiple containers and file compression processes). So we choose to focus on end-to-end tests. 
 All the tests are located insinde the `web-app/tests` folder.  
+
+<footer>
+  <p align="center">
+    <strong>ESEO WebCube</strong><br>
+    Copyright © 2018 | Written by PRENOM NOM (ou option)
+  </p>
+</footer>
