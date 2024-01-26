@@ -17,7 +17,7 @@ To be able to develop WebCube, you will need to:
 3. Start the front-end application: `npm run dev` (runs on localhost:5173)
 4. Go to the api directory: `cd ../api`
 5. Start a MySQL/MariaDB database and set the url and credentials of it inside the `api/src/main/resources/application-dev.properties` file
-6. Remove the Proxy setting in the UserController.java 
+6. Comment out the Proxy setting in the UserController.java (line 96/98)
 ```java
 // Set the proxy
 Proxy proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress("192.168.4.8", 3128));
