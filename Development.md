@@ -117,6 +117,6 @@ All the tests are located insinde the `web-app/tests` folder.
 <footer>
   <p align="center">
     <strong>ESEO WebCube</strong><br>
-    Copyright © 2018 | Written by PRENOM NOM (ou option)
+    Copyright © 2018 | Written by Arthur MEYNIEL
   </p>
 </footer>
