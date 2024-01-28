@@ -130,6 +130,6 @@ Providing solutions to common deployment and infrastructure-related issues:
 <footer>
   <p align="center">
     <strong>ESEO WebCube</strong><br>
-    Copyright © 2018 | Written by Théo Lurat
+    Copyright © 2018 | Written by Théo L.
   </p>
 </footer>
